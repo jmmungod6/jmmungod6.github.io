@@ -10,7 +10,7 @@ TECH = {
     "openfoam": ("OpenFOAM.png", "OpenFOAM"), "ansys": ("ansys.png", "Ansys"),
     "openfast": ("OpenFAST.png", "OpenFAST"), "freecad": ("freecad.png", "FreeCAD"),
     "matlab": ("matlab.png", "Matlab"), "autocad": ("autocad.png", "AutoCAD"), "bv": ("bv.jpg", "Bureau Veritas"),
-    "navcad": ("navcad.svg", "NavCAD"), "propcad": ("propcad.svg", "PropCAD"),
+    "navcad": ("navcad.png", "NavCAD"), "propcad": ("propcad.png", "PropCAD"),
 }
 EXTRA = {"mars": "MARS 2000", "steel": "STEEL"}
 
@@ -18,7 +18,7 @@ LI = "https://www.linkedin.com/in/juanmanuelmunozgodin/"
 
 UI = {
     "es": dict(nav=[("sobremi", "Sobre mí"), ("experiencia", "Experiencia"), ("portfolio", "Proyectos y publicaciones"), ("estudios", "Estudios")],
-               role="Ingeniero CFD | Arquitecto Naval e Ingeniero Marino", tech="Tecnologías", more="Más info", all="Todos",
+               role="Ingeniero CFD | Arquitecto Naval e Ingeniero Marítimo", tech="Tecnologías", more="Más info", all="Todos",
                personal="Proyectos", group="Grupales", pubs="Publicaciones", tag_p="Personal", tag_g="Grupal",
                cv="./pdf/CV_JuanManuel_MunozGodin.pdf", copy="Copiar email", copied="Copiado",
                top="Volver arriba"),
@@ -40,10 +40,10 @@ ABOUT = {
 
 SUB = {
     "es": dict(exp=("Experiencia", "Desarrollo profesional en el <strong>sector Naval</strong>"),
-               proj=("Proyectos y publicaciones", "Aplicando la teoría a la práctica en <strong>Arquitectura Naval</strong>"),
+               proj=("Proyectos y publicaciones", ""),
                edu=("Estudios", "Educación y Certificaciones"), about="Sobre mí"),
     "en": dict(exp=("Experience", "Professional development in the <strong>Naval sector</strong>"),
-               proj=("Projects and publications", "Applying theory to practice in <strong>Naval Architecture</strong>"),
+               proj=("Projects and publications", ""),
                edu=("Education", "Education and Certifications"), about="Professional Summary"),
 }
 
@@ -56,7 +56,7 @@ EXP = [
                "en": "Contract for European project “European Patrol Corvette” in naval architecture department"},
          items={"es": ["Realización de maqueta digital del proyecto.", "Diseño y comprobación de rutas de escape.", "Comprobación de protección pasiva a fuego."],
                 "en": ["Creation of a digital model of the project.", "Design and testing of the evacuation routes.", "Checking of passive fire protection in the ship"]},
-         tech=["nx", "rhino", "excel"]),
+         tech=["nx", "rhino"]),
     dict(org="Siemens Digital Industries", date={"es": "02/2023 - 06/2024", "en": "02/2023 - 06/2024"}, link=LI + "details/experience/",
          role={"es": "Becario en Quality Assurance and Quality control", "en": "Intern in Quality Assurance and Quality control"},
          items={"es": ["Validación y pruebas de nuevos desarrollos en NX para arquitectura naval, garantizando su correcta integración.",
@@ -106,7 +106,7 @@ PROJ = [
          items={"es": ["Cálculo de la resistencia al avance a través de métodos manuales, modelos semi-empíricos y CFD", "Diseño y comparación del propulsor por diversos métodos"],
                 "en": ["Resistance calculation using manual methods, semi-empirical models, and CFD.", "Design and comparison of the propeller using various methods."]},
          tech=["rhino", "maxsurf", "matlab", "openfoam", "freecad"]),
-    dict(kind="p", img=P + "Modificacion estructural.png", link="https://drive.google.com/file/d/1XCjVrAket6fKBrUjH4yRIYxZWlGeEGyu/view?usp=sharing",
+    dict(kind="g", img=P + "Modificacion estructural.png", link="https://drive.google.com/file/d/1XCjVrAket6fKBrUjH4yRIYxZWlGeEGyu/view?usp=sharing",
          title={"es": "Modificación estructural", "en": "Structural modification"},
          items={"es": ["Transformación de un buque portacontenedores mediante un aumento de manga igual al largo de un contenedor", "Aumento de la carga de contenedores en un 13.1%", "Estudio de viabilidad estructural"],
                 "en": ["Conversion of a container ship by increasing its beam to the length of a container.", "Increase in container load by 13.1%.", "Structural feasibility study."]},
