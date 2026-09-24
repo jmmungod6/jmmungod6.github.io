@@ -18,7 +18,7 @@ LI = "https://www.linkedin.com/in/juanmanuelmunozgodin/"
 
 UI = {
     "es": dict(nav=[("sobremi", "Sobre mí"), ("experiencia", "Experiencia"), ("portfolio", "Proyectos y publicaciones"), ("estudios", "Estudios")],
-               role="Ingeniero CFD | Arquitecto Naval e Ingeniero Marítimo", tech="Tecnologías", more="Más info", all="Todos",
+               role="Ingeniero CFD | Ingeniero Naval y Oceánico", tech="Tecnologías", more="Más info", all="Todos",
                personal="Proyectos", group="Grupales", pubs="Publicaciones", tag_p="Personal", tag_g="Grupal",
                cv="./pdf/CV_JuanManuel_MunozGodin.pdf", copy="Copiar email", copied="Copiado",
                top="Volver arriba"),
