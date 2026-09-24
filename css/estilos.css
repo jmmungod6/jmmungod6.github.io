@@ -158,18 +158,9 @@ html[lang="en"] [data-lang="es"] {
 }
 
 .hero-role {
-    margin: 4px 0 0;
+    margin: 4px 0 16px;
     font-size: 1.2rem;
     color: var(--navy-2);
-}
-
-.hero-loc {
-    margin: 6px 0 16px;
-    color: var(--navy-2);
-}
-
-.hero-loc i {
-    margin-right: 4px;
 }
 
 .hero-actions {
