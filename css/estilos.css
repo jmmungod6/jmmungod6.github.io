@@ -556,3 +556,44 @@ html[lang="en"] [data-lang="es"] {
         scroll-behavior: auto;
     }
 }
+
+/* Proyectos y publicaciones */
+.subhead {
+    margin: 8px 0 12px;
+    font-size: 1.25rem;
+}
+
+.grid + .subhead {
+    margin-top: 28px;
+}
+
+.pubs {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+}
+
+.pub {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    border-left: 4px solid var(--accent);
+}
+
+.pub p {
+    margin: 0;
+}
+
+.pub-kind {
+    font-weight: 700;
+}
+
+.pub-ref {
+    margin-top: 4px !important;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--navy-2);
+}
