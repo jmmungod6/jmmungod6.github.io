@@ -198,7 +198,7 @@ def block(lang):
     o.append(f'<section class="section" id="{ids[1]}">{head("02", *s["exp"])}<ol class="timeline">')
     for x in EXP:
         o.append(f'''<li class="tl-item"><span class="tl-node"></span><article class="card">
-<div class="card-top"><div class="org"><img class="org-logo" src="./Imagenes/empresas/{x["logo"]}" alt="" width="40" height="40"><h3>{e(x["org"])}</h3></div><time>{x["date"][lang]}</time></div>
+<div class="org"><img class="org-logo" src="./Imagenes/empresas/{x["logo"]}" alt="" width="48" height="48"><div><h3>{e(x["org"])}</h3><time>{x["date"][lang]}</time></div></div>
 {f'<p class="card-role">{e(x["role"][lang])}</p>' if x["role"] else ""}{ul(x["items"][lang]) if x["items"] else ""}
 <div class="card-foot"><div><p class="label">{u["tech"]}</p>{chips(x["tech"])}</div>{more(x["link"], lang)}</div></article></li>''')
     o.append("</ol></section>")
