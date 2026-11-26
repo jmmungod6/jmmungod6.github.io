@@ -50,8 +50,8 @@ SUB = {
 EXP = [
     dict(org="Vicus Desarrollos Tecnológicos", date={"es": "02/2025 - actualidad", "en": "02/2025 - present"}, link=LI,
          logo="vicus.png", role={"es": "Ingeniero CFD", "en": "CFD Engineer"},
-         items={"es": ["Optimización de formas de carena con CFD integrado.", "Diseño de hélices.", "Diseño y evaluación de dispositivos de ahorro de energía (ESDs)."],
-                "en": ["Hull form optimization with integrated CFD.", "Propeller design.", "Design and assessment of energy saving devices (ESDs)."]},
+         items={"es": ["Optimización de formas de carena con CFD integrado.", "Diseño y optimización de hélices.", "Diseño y evaluación de dispositivos de ahorro de energía (ESDs)."],
+                "en": ["Hull form optimization with integrated CFD.", "Propeller design and optimization.", "Design and assessment of energy saving devices (ESDs)."]},
          tech=["openfoam", "rhino", "navcad", "propcad", "python"]),
     dict(org="Navantia S.A", logo="navantia.png", date={"es": "10/2024 - 02/2025", "en": "10/2024 - 02/2025"}, link=LI,
          role={"es": 'Contrato para proyecto europeo "European Patrol Corvette" en departamento de arquitectura naval',
