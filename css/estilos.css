@@ -588,3 +588,21 @@ html[lang="en"] [data-lang="es"] {
     font-weight: 600;
     color: var(--navy-2);
 }
+
+/* Logos de empresa */
+.org {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.org-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    padding: 4px;
+    border-radius: 8px;
+    background: #fff;
+    border: 1px solid var(--line);
+    flex-shrink: 0;
+}

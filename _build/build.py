@@ -23,7 +23,7 @@ UI = {
                cv="./pdf/CV_JuanManuel_MunozGodin.pdf", copy="Copiar email", copied="Copiado",
                top="Volver arriba"),
     "en": dict(nav=[("aboutme", "Professional Summary"), ("experience", "Experience"), ("projects", "Projects and publications"), ("education", "Education")],
-               role="CFD Engineer | Naval Architect and Marine Engineer", tech="Technologies", more="More info", all="All",
+               role="CFD Engineer | MSc Naval Architect and Marine Engineer", tech="Technologies", more="More info", all="All",
                personal="Projects", group="Group", pubs="Publications", tag_p="Personal", tag_g="Group",
                cv="./pdf/Munoz Godin Juan Manuel - English CV.pdf", copy="Copy email", copied="Copied",
                top="Back to top"),
@@ -33,7 +33,7 @@ ABOUT = {
     "es": ["Soy Ingeniero Naval y Oceánico por la Universidad Politécnica de Madrid, con experiencia en el ámbito hidrodinámico, tanto en la evaluación como en el diseño de buques. Actualmente trabajo en Vicus Desarrollos Tecnológicos, donde me dedico principalmente a la optimización de formas, el diseño de hélices y de dispositivos de ahorro de energía (ESDs), con la simulación CFD integrada en todo el proceso.",
            "Antes pasé por el canal de ensayos del INTA-CEHIPAR, por el equipo de calidad de Siemens Digital Industries y por el departamento de arquitectura naval de Navantia. Eso me ha dado una visión bastante completa: desde el ensayo con modelos hasta el software de diseño y el proyecto de un buque real.",
            "Me motiva entender por qué un casco o una hélice se comportan como lo hacen, y convertir ese conocimiento en diseños más eficientes y sostenibles."],
-    "en": ["I am a Naval and Ocean Engineer from the Universidad Politécnica de Madrid, with experience in hydrodynamics, both in the assessment and the design of ships. I currently work at Vicus Desarrollos Tecnológicos, where I mainly focus on hull form optimization, propeller design and energy saving devices (ESDs), with CFD simulation integrated throughout the process.",
+    "en": ["I am an MSc Naval Architect and Marine Engineer from the Universidad Politécnica de Madrid, with experience in hydrodynamics, both in the assessment and the design of ships. I currently work at Vicus Desarrollos Tecnológicos, where I mainly focus on hull form optimization, propeller design and energy saving devices (ESDs), with CFD simulation integrated throughout the process.",
            "Before that, I worked at the INTA-CEHIPAR towing tank, in the quality team at Siemens Digital Industries and in the naval architecture department at Navantia. This has given me a well-rounded view: from model testing to design software and the project of a real ship.",
            "I am driven by understanding why a hull or a propeller behaves the way it does, and turning that knowledge into more efficient and sustainable designs."],
 }
@@ -49,22 +49,24 @@ SUB = {
 
 EXP = [
     dict(org="Vicus Desarrollos Tecnológicos", date={"es": "02/2025 - actualidad", "en": "02/2025 - present"}, link=LI,
-         role=None, items=None,  # PENDIENTE: puesto y tareas
+         logo="vicus.png", role={"es": "Ingeniero CFD", "en": "CFD Engineer"},
+         items={"es": ["Optimización de formas de carena con CFD integrado.", "Diseño de hélices.", "Diseño y evaluación de dispositivos de ahorro de energía (ESDs)."],
+                "en": ["Hull form optimization with integrated CFD.", "Propeller design.", "Design and assessment of energy saving devices (ESDs)."]},
          tech=["openfoam", "rhino", "navcad", "propcad", "python"]),
-    dict(org="Navantia S.A", date={"es": "10/2024 - 02/2025", "en": "10/2024 - 02/2025"}, link=LI,
+    dict(org="Navantia S.A", logo="navantia.png", date={"es": "10/2024 - 02/2025", "en": "10/2024 - 02/2025"}, link=LI,
          role={"es": 'Contrato para proyecto europeo "European Patrol Corvette" en departamento de arquitectura naval',
                "en": "Contract for European project “European Patrol Corvette” in naval architecture department"},
          items={"es": ["Realización de maqueta digital del proyecto.", "Diseño y comprobación de rutas de escape.", "Comprobación de protección pasiva a fuego."],
                 "en": ["Creation of a digital model of the project.", "Design and testing of the evacuation routes.", "Checking of passive fire protection in the ship"]},
          tech=["nx", "rhino"]),
-    dict(org="Siemens Digital Industries", date={"es": "02/2023 - 06/2024", "en": "02/2023 - 06/2024"}, link=LI + "details/experience/",
+    dict(org="Siemens Digital Industries", logo="siemens.svg", date={"es": "02/2023 - 06/2024", "en": "02/2023 - 06/2024"}, link=LI + "details/experience/",
          role={"es": "Becario en Quality Assurance and Quality control", "en": "Intern in Quality Assurance and Quality control"},
          items={"es": ["Validación y pruebas de nuevos desarrollos en NX para arquitectura naval, garantizando su correcta integración.",
                        "Ejecución de más de 50 pruebas automáticas en los módulos FSYSD, FDEFIN y FPIPE de Foran, utilizando Squish froglogic con Python."],
                 "en": ["Validation and testing of new developments in NX for naval architecture, ensuring their proper integration.",
                        "Execution of over 50 automated tests in the FSYSD, FDEFIN, and FPIPE modules of Foran, using Squish Froglogic with Python."]},
          tech=["foran", "nx", "python"]),
-    dict(org="INTA CEHIPAR", date={"es": "09/2022 - 02/2023", "en": "09/2022 - 02/2023"}, link=LI + "details/experience/",
+    dict(org="INTA CEHIPAR", logo="inta.png", date={"es": "09/2022 - 02/2023", "en": "09/2022 - 02/2023"}, link=LI + "details/experience/",
          role={"es": "Estudiante en prácticas en Canal de Aguas tranquilas", "en": "Intership student in Calm Water Basin"},
          items={"es": ["Seguimiento y extrapolación de resultados en ensayos hidrodinámicos, aplicados a modelos reales en más de 5 proyectos.",
                        "Apoyo en ensayos de cavitación y en el canal de olas, contribuyendo al estudio de nuevos software CAD/CAM."],
@@ -177,7 +179,7 @@ def block(lang):
     # hero
     o.append(f'''<section class="hero" id="top-{lang}">
   <div class="hero-inner">
-    <div class="hero-photo"><img src="./Imagenes/foto_personal_difuminada.jpg" alt="Juan Manuel Muñoz Godin" width="220" height="220"></div>
+    <div class="hero-photo"><img src="./Imagenes/portada.jpg" alt="Juan Manuel Muñoz Godin" width="220" height="220"></div>
     <div class="hero-text">
       <h1>Juan Manuel Muñoz Godin</h1>
       <p class="hero-role">{u["role"]}</p>
@@ -196,7 +198,7 @@ def block(lang):
     o.append(f'<section class="section" id="{ids[1]}">{head("02", *s["exp"])}<ol class="timeline">')
     for x in EXP:
         o.append(f'''<li class="tl-item"><span class="tl-node"></span><article class="card">
-<div class="card-top"><h3>{e(x["org"])}</h3><time>{x["date"][lang]}</time></div>
+<div class="card-top"><div class="org"><img class="org-logo" src="./Imagenes/empresas/{x["logo"]}" alt="" width="40" height="40"><h3>{e(x["org"])}</h3></div><time>{x["date"][lang]}</time></div>
 {f'<p class="card-role">{e(x["role"][lang])}</p>' if x["role"] else ""}{ul(x["items"][lang]) if x["items"] else ""}
 <div class="card-foot"><div><p class="label">{u["tech"]}</p>{chips(x["tech"])}</div>{more(x["link"], lang)}</div></article></li>''')
     o.append("</ol></section>")
