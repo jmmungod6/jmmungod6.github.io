@@ -223,8 +223,8 @@ def block(lang):
     # education
     o.append(f'<section class="section" id="{ids[3]}">{head("04", *s["edu"])}<div class="edu">')
     for x in EDU:
-        o.append(f'''<article class="card"><div class="card-top"><h3>{e(x["title"][lang])}</h3><time>{x["date"][lang]}</time></div>
-<p class="card-role">{e(x["org"][lang])}</p><div class="card-foot"><div><p class="label">{u["tech"]}</p>{chips(x["tech"])}</div>{more(x["link"], lang)}</div></article>''')
+        o.append(f'''<article class="card"><div class="org"><img class="org-logo" src="./Imagenes/empresas/upm.png" alt="" width="48" height="48"><div><h3>{e(x["title"][lang])}</h3><time>{x["date"][lang]}</time></div></div>
+<p class="card-role edu-org">{e(x["org"][lang])}</p><div class="card-foot"><div><p class="label">{u["tech"]}</p>{chips(x["tech"])}</div>{more(x["link"], lang)}</div></article>''')
     o.append("</div></section></div>")
     return "\n".join(o)
 

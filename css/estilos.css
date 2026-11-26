@@ -646,3 +646,17 @@ html[lang="en"] [data-lang="es"] {
 .chip img {
     background: #fff;
 }
+
+/* Estudios: misma cabecera que experiencia */
+.edu .card {
+    display: flex;
+    flex-direction: column;
+}
+
+.edu .card-foot {
+    margin-top: auto;
+}
+
+.edu-org {
+    margin: 10px 0 12px;
+}
