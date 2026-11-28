@@ -30,12 +30,10 @@ UI = {
 }
 
 ABOUT = {
-    "es": ["Soy Ingeniero Naval y Oceánico por la Universidad Politécnica de Madrid, con experiencia en el ámbito hidrodinámico, tanto en la evaluación como en el diseño de buques. Actualmente trabajo en Vicus Desarrollos Tecnológicos, donde me dedico principalmente a la optimización de formas, el diseño de hélices y de dispositivos de ahorro de energía (ESDs), con la simulación CFD integrada en todo el proceso.",
-           "Antes pasé por el canal de ensayos del INTA-CEHIPAR, por el equipo de calidad de Siemens Digital Industries y por el departamento de arquitectura naval de Navantia. Eso me ha dado una visión bastante completa: desde el ensayo con modelos hasta el software de diseño y el proyecto de un buque real.",
-           "Me motiva entender por qué un casco o una hélice se comportan como lo hacen, y convertir ese conocimiento en diseños más eficientes y sostenibles."],
-    "en": ["I am an MSc Naval Architect and Marine Engineer from the Universidad Politécnica de Madrid, with experience in hydrodynamics, both in the assessment and the design of ships. I currently work at Vicus Desarrollos Tecnológicos, where I mainly focus on hull form optimization, propeller design and energy saving devices (ESDs), with CFD simulation integrated throughout the process.",
-           "Before that, I worked at the INTA-CEHIPAR towing tank, in the quality team at Siemens Digital Industries and in the naval architecture department at Navantia. This has given me a well-rounded view: from model testing to design software and the project of a real ship.",
-           "I am driven by understanding why a hull or a propeller behaves the way it does, and turning that knowledge into more efficient and sustainable designs."],
+    "es": ["Soy ingeniero CFD especializado en hidrodinámica naval. Desde inicios de 2025, en Vicus Desarrollos Tecnológicos, he participado en más de 20 proyectos con OpenFOAM: evaluación hidrodinámica de buques y diseño y optimización de formas, hélices y dispositivos de ahorro de energía (ESDs). He trabajado con embarcaciones rápidas, pesqueros, buques oceanográficos y mercantes.",
+           "Soy Ingeniero Naval y Oceánico por la Universidad Politécnica de Madrid. Mi base hidrodinámica empezó en el canal de ensayos del INTA-CEHIPAR, con modelos físicos. Esa experiencia me ayuda a interpretar y validar con criterio los resultados numéricos."],
+    "en": ["I am a CFD engineer specialized in ship hydrodynamics. Since early 2025, at Vicus Desarrollos Tecnológicos, I have contributed to more than 20 projects using OpenFOAM: hydrodynamic assessment of ships, and design and optimization of hull forms, propellers and energy saving devices (ESDs). I have worked on fast craft, fishing vessels, oceanographic research vessels and merchant ships.",
+           "I hold an MSc in Naval Architect and Marine Engineering from the Universidad Politécnica de Madrid. My hydrodynamic background began at the INTA-CEHIPAR towing tank, working with physical models. That experience helps me interpret and validate numerical results with sound judgement."],
 }
 
 SUB = {
