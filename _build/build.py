@@ -128,8 +128,13 @@ PUBS = [
          title={"es": "Implementación del método semi-empírico de predicción de resistencia al avance de Savitsky para embarcaciones rápidas en el software libre FreeCAD.",
                 "en": "Implementation of Savitsky's semi-empirical resistance prediction method for high-speed craft in the open-source software FreeCAD."},
          ref="GAN - 391"),
-    # PENDIENTE: paper (título, revista/congreso, año, pdf="./pdf/...")
 ]
+# Paper: va primero. Cambiar pdf por la URL del post de LinkedIn cuando esté publicado.
+PUBS.insert(0, dict(kind={"es": "Artículo en congreso", "en": "Conference paper"},
+         pdf=LI + "recent-activity/all/",
+         title={"es": "Wind heeling moment evaluation using RANS CFD: implications for the IMO Weather Criterion across five vessel types",
+                "en": "Wind heeling moment evaluation using RANS CFD: implications for the IMO Weather Criterion across five vessel types"},
+         ref="21st International Ship Stability Workshop (ISSW 2026) · Ferrol, Spain"))
 
 EDU = [
     dict(title={"es": "Máster Habilitante Ingeniería Naval y Oceánica", "en": "Master's Degree in Naval and Oceanic Engineering"},
@@ -213,7 +218,7 @@ def block(lang):
     o += [pcard(x) for x in PROJ if x["kind"] == "p"]
     o.append(f'</div><h3 class="subhead">{u["pubs"]}</h3><ul class="pubs">')
     for x in PUBS:
-        link = f'<a class="more" href="{e(x["pdf"])}" target="_blank" rel="noopener">PDF {ARROW}</a>' if x["pdf"] else ""
+        link = f'<a class="more" href="{e(x["pdf"])}" target="_blank" rel="noopener">{"Ver publicación" if lang=="es" else "View publication"} {ARROW}</a>' if x["pdf"] else ""
         o.append(f'<li class="card pub"><div><p class="pub-kind">{e(x["kind"][lang])}</p><p class="pub-title">{e(x["title"][lang])}</p><p class="pub-ref">{e(x["ref"])}</p></div>{link}</li>')
     o.append('</ul><template class="recamara">')
     o += [pcard(x) for x in PROJ if x["kind"] == "g"]
