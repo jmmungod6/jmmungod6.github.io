@@ -129,6 +129,12 @@ PUBS = [
                 "en": "Implementation of Savitsky's semi-empirical resistance prediction method for high-speed craft in the open-source software FreeCAD."},
          ref="GAN - 391"),
 ]
+# TFM
+PUBS.insert(0, dict(kind={"es": "Trabajo Fin de Máster", "en": "Master's thesis"},
+         pdf="./pdf/TFM-369_Juan_Manuel_Munoz_Godin.pdf", repo="https://github.com/jmmungod6/TFM-369-JuanManuel-Munoz",
+         title={"es": "Diseño conceptual y análisis hidrodinámico de una plataforma semisumergible para aerogenerador offshore de 15 MW con jaulas de acuicultura de 35000 m³ de capacidad",
+                "en": "Conceptual design and hydrodynamic analysis of a semi-submersible platform for a 15 MW offshore wind turbine with 35,000 m³ aquaculture cages"},
+         ref="UPM · TFM-369 · 2026 · OpenFAST · OpenFOAM · Ansys AQWA"))
 # Paper: va primero. Cambiar pdf por la URL del post de LinkedIn cuando esté publicado.
 PUBS.insert(0, dict(kind={"es": "Artículo en congreso", "en": "Conference paper"},
          pdf="./pdf/ISSW2026_wind_heeling_moment_RANS_CFD.pdf",
@@ -219,6 +225,10 @@ def block(lang):
     o.append(f'</div><h3 class="subhead">{u["pubs"]}</h3><ul class="pubs">')
     for x in PUBS:
         link = f'<a class="more" href="{e(x["pdf"])}" target="_blank" rel="noopener">{"Ver PDF" if lang=="es" else "View PDF"} {ARROW}</a>' if x["pdf"] else ""
+        if x.get("repo"):
+            link += f'<a class="more" href="{e(x["repo"])}" target="_blank" rel="noopener">{"Repositorio" if lang=="es" else "Repository"} {ARROW}</a>'
+        if link:
+            link = f'<div class="pub-links">{link}</div>'
         o.append(f'<li class="card pub"><div><p class="pub-kind">{e(x["kind"][lang])}</p><p class="pub-title">{e(x["title"][lang])}</p><p class="pub-ref">{e(x["ref"])}</p></div>{link}</li>')
     o.append('</ul><template class="recamara">')
     o += [pcard(x) for x in PROJ if x["kind"] == "g"]
@@ -252,8 +262,8 @@ page = f'''<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script src="https://kit.fontawesome.com/d3f74db245.js" crossorigin="anonymous" defer></script>
-<link rel="stylesheet" href="./css/estilos.css?v=2">
-<script src="./JS/script.js?v=2" defer></script>
+<link rel="stylesheet" href="./css/estilos.css?v=3">
+<script src="./JS/script.js?v=3" defer></script>
 </head>
 <body>
 <header class="topbar">

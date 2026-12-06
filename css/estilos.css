@@ -660,3 +660,20 @@ html[lang="en"] [data-lang="es"] {
 .edu-org {
     margin: 10px 0 12px;
 }
+
+.pub-links {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+    .pub {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .pub-links {
+        flex-direction: row;
+    }
+}
