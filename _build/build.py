@@ -131,7 +131,7 @@ PUBS = [
 ]
 # Paper: va primero. Cambiar pdf por la URL del post de LinkedIn cuando esté publicado.
 PUBS.insert(0, dict(kind={"es": "Artículo en congreso", "en": "Conference paper"},
-         pdf=LI,
+         pdf="./pdf/ISSW2026_wind_heeling_moment_RANS_CFD.pdf",
          title={"es": "Wind heeling moment evaluation using RANS CFD: implications for the IMO Weather Criterion across five vessel types",
                 "en": "Wind heeling moment evaluation using RANS CFD: implications for the IMO Weather Criterion across five vessel types"},
          ref="21st International Ship Stability Workshop (ISSW 2026) · Ferrol, Spain"))
@@ -218,7 +218,7 @@ def block(lang):
     o += [pcard(x) for x in PROJ if x["kind"] == "p"]
     o.append(f'</div><h3 class="subhead">{u["pubs"]}</h3><ul class="pubs">')
     for x in PUBS:
-        link = f'<a class="more" href="{e(x["pdf"])}" target="_blank" rel="noopener">{"Ver publicación" if lang=="es" else "View publication"} {ARROW}</a>' if x["pdf"] else ""
+        link = f'<a class="more" href="{e(x["pdf"])}" target="_blank" rel="noopener">{"Ver PDF" if lang=="es" else "View PDF"} {ARROW}</a>' if x["pdf"] else ""
         o.append(f'<li class="card pub"><div><p class="pub-kind">{e(x["kind"][lang])}</p><p class="pub-title">{e(x["title"][lang])}</p><p class="pub-ref">{e(x["ref"])}</p></div>{link}</li>')
     o.append('</ul><template class="recamara">')
     o += [pcard(x) for x in PROJ if x["kind"] == "g"]
