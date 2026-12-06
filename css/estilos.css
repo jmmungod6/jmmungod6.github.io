@@ -677,3 +677,9 @@ html[lang="en"] [data-lang="es"] {
         flex-direction: row;
     }
 }
+
+.proj-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}

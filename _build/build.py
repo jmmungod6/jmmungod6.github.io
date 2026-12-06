@@ -91,6 +91,11 @@ PROJ = [
          items={"es": ["Modelado y simulación de la plataforma flotante a través de Ansys-Aqwa", "Evaluación de los movimientos y tensiones de la plataforma", "Análisis del sistema de anclaje"],
                 "en": ["Modeling and simulation of the floating platform using ANSYS-AQWA.", "Evaluation of platform motions and stresses.", "Analysis of the mooring system."]},
          tech=["rhino", "maxsurf", "ansys"]),
+    dict(kind="p", img=P + "TFM_openfoam.jpg", pdf="./pdf/TFM-369_Juan_Manuel_Munoz_Godin.pdf", repo="https://github.com/jmmungod6/TFM-369-JuanManuel-Munoz",
+         title={"es": "TFM. Plataforma semisumergible para aerogenerador offshore de 15 MW con acuicultura", "en": "Master's Thesis. Semi-submersible platform for a 15 MW offshore wind turbine with aquaculture"},
+         items={"es": ["Diseño conceptual, fondeo, estabilidad y escantillonado de la plataforma", "Más de 68 simulaciones acopladas aero-hidro-servo-elásticas en OpenFAST", "Caracterización de masa añadida y amortiguamiento con CFD en OpenFOAM"],
+                "en": ["Conceptual design, mooring, stability and structural scantlings of the platform", "68+ coupled aero-hydro-servo-elastic simulations in OpenFAST", "Added mass and damping characterization with CFD in OpenFOAM"]},
+         tech=["openfoam", "openfast", "ansys", "maxsurf", "python"]),
     dict(kind="p", img=P + "FreeCAD.png", link=LI,
          title={"es": "TFG. Modelos de predicción de resistencia al avance en FreeCAD", "en": "Final Degree Project. Resistance prediction models in FreeCAD"},
          items={"es": ["Implementación de modelos semi-empíricos de predicción de resistencia al avance dentro del software libre FreeCAD", "Método de Holtrop y método de Amadeo"],
@@ -129,12 +134,6 @@ PUBS = [
                 "en": "Implementation of Savitsky's semi-empirical resistance prediction method for high-speed craft in the open-source software FreeCAD."},
          ref="GAN - 391"),
 ]
-# TFM
-PUBS.insert(0, dict(kind={"es": "Trabajo Fin de Máster", "en": "Master's thesis"},
-         pdf="./pdf/TFM-369_Juan_Manuel_Munoz_Godin.pdf", repo="https://github.com/jmmungod6/TFM-369-JuanManuel-Munoz",
-         title={"es": "Diseño conceptual y análisis hidrodinámico de una plataforma semisumergible para aerogenerador offshore de 15 MW con jaulas de acuicultura de 35000 m³ de capacidad",
-                "en": "Conceptual design and hydrodynamic analysis of a semi-submersible platform for a 15 MW offshore wind turbine with 35,000 m³ aquaculture cages"},
-         ref="UPM · TFM-369 · 2026 · OpenFAST · OpenFOAM · Ansys AQWA"))
 # Paper: va primero. Cambiar pdf por la URL del post de LinkedIn cuando esté publicado.
 PUBS.insert(0, dict(kind={"es": "Artículo en congreso", "en": "Conference paper"},
          pdf="./pdf/ISSW2026_wind_heeling_moment_RANS_CFD.pdf",
@@ -212,6 +211,13 @@ def block(lang):
 <div class="card-foot"><div><p class="label">{u["tech"]}</p>{chips(x["tech"])}</div>{more(x["link"], lang)}</div></article></li>''')
     o.append("</ol></section>")
     # projects + publications (los grupales quedan guardados en un <template>, sin mostrarse)
+    def plinks(x):
+        if not x.get("pdf"):
+            return more(x["link"], lang)
+        h = f'<a class="more" href="{e(x["pdf"])}" target="_blank" rel="noopener">{"Ver PDF" if lang=="es" else "View PDF"} {ARROW}</a>'
+        if x.get("repo"):
+            h += f'<a class="more" href="{e(x["repo"])}" target="_blank" rel="noopener">{"Repositorio" if lang=="es" else "Repository"} {ARROW}</a>'
+        return f'<div class="proj-links">{h}</div>'
     def pcard(x):
         if "video" in x:
             media = f'<iframe src="{x["video"]}" loading="lazy" allow="autoplay; fullscreen" title="{e(x["title"][lang])}"></iframe>'
@@ -219,7 +225,7 @@ def block(lang):
             media = f'<img src="{e(x["img"])}" alt="{e(x["title"][lang])}" loading="lazy">'
         return f'''<article class="card project"><figure class="media">{media}</figure>
 <div class="project-body"><h3>{e(x["title"][lang])}</h3>{ul(x["items"][lang])}
-<div class="card-foot"><div><p class="label">{u["tech"]}</p>{chips(x["tech"])}</div>{more(x["link"], lang)}</div></div></article>'''
+<div class="card-foot"><div><p class="label">{u["tech"]}</p>{chips(x["tech"])}</div>{plinks(x)}</div></div></article>'''
     o.append(f'<section class="section" id="{ids[2]}">{head("03", *s["proj"])}<h3 class="subhead">{u["personal"]}</h3><div class="grid">')
     o += [pcard(x) for x in PROJ if x["kind"] == "p"]
     o.append(f'</div><h3 class="subhead">{u["pubs"]}</h3><ul class="pubs">')
@@ -262,8 +268,8 @@ page = f'''<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script src="https://kit.fontawesome.com/d3f74db245.js" crossorigin="anonymous" defer></script>
-<link rel="stylesheet" href="./css/estilos.css?v=3">
-<script src="./JS/script.js?v=3" defer></script>
+<link rel="stylesheet" href="./css/estilos.css?v=4">
+<script src="./JS/script.js?v=4" defer></script>
 </head>
 <body>
 <header class="topbar">
