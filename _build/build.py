@@ -57,14 +57,14 @@ EXP = [
          items={"es": ["Realización de maqueta digital del proyecto.", "Diseño y comprobación de rutas de escape.", "Comprobación de protección pasiva a fuego."],
                 "en": ["Creation of a digital model of the project.", "Design and testing of the evacuation routes.", "Checking of passive fire protection in the ship"]},
          tech=["nx", "rhino"]),
-    dict(org="Siemens Digital Industries", logo="siemens.svg", date={"es": "02/2023 - 06/2024", "en": "02/2023 - 06/2024"}, link=LI + "details/experience/",
+    dict(org="Siemens Digital Industries", logo="siemens.svg", date={"es": "02/2023 - 06/2024", "en": "02/2023 - 06/2024"}, link=LI,
          role={"es": "Becario en Quality Assurance and Quality control", "en": "Intern in Quality Assurance and Quality control"},
          items={"es": ["Validación y pruebas de nuevos desarrollos en NX para arquitectura naval, garantizando su correcta integración.",
                        "Ejecución de más de 50 pruebas automáticas en los módulos FSYSD, FDEFIN y FPIPE de Foran, utilizando Squish froglogic con Python."],
                 "en": ["Validation and testing of new developments in NX for naval architecture, ensuring their proper integration.",
                        "Execution of over 50 automated tests in the FSYSD, FDEFIN, and FPIPE modules of Foran, using Squish Froglogic with Python."]},
          tech=["foran", "nx", "python"]),
-    dict(org="INTA CEHIPAR", logo="inta.png", date={"es": "09/2022 - 02/2023", "en": "09/2022 - 02/2023"}, link=LI + "details/experience/",
+    dict(org="INTA CEHIPAR", logo="inta.png", date={"es": "09/2022 - 02/2023", "en": "09/2022 - 02/2023"}, link=LI,
          role={"es": "Estudiante en prácticas en Canal de Aguas tranquilas", "en": "Intership student in Calm Water Basin"},
          items={"es": ["Seguimiento y extrapolación de resultados en ensayos hidrodinámicos, aplicados a modelos reales en más de 5 proyectos.",
                        "Apoyo en ensayos de cavitación y en el canal de olas, contribuyendo al estudio de nuevos software CAD/CAM."],
@@ -91,7 +91,7 @@ PROJ = [
          items={"es": ["Modelado y simulación de la plataforma flotante a través de Ansys-Aqwa", "Evaluación de los movimientos y tensiones de la plataforma", "Análisis del sistema de anclaje"],
                 "en": ["Modeling and simulation of the floating platform using ANSYS-AQWA.", "Evaluation of platform motions and stresses.", "Analysis of the mooring system."]},
          tech=["rhino", "maxsurf", "ansys"]),
-    dict(kind="p", img=P + "FreeCAD.png", link=LI + "details/projects/",
+    dict(kind="p", img=P + "FreeCAD.png", link=LI,
          title={"es": "TFG. Modelos de predicción de resistencia al avance en FreeCAD", "en": "Final Degree Project. Resistance prediction models in FreeCAD"},
          items={"es": ["Implementación de modelos semi-empíricos de predicción de resistencia al avance dentro del software libre FreeCAD", "Método de Holtrop y método de Amadeo"],
                 "en": ["Implementation of semi-empirical models for resistance prediction in the open-source software FreeCAD.", "Holtrop method and Amadeo method."]},
@@ -131,7 +131,7 @@ PUBS = [
 ]
 # Paper: va primero. Cambiar pdf por la URL del post de LinkedIn cuando esté publicado.
 PUBS.insert(0, dict(kind={"es": "Artículo en congreso", "en": "Conference paper"},
-         pdf=LI + "recent-activity/all/",
+         pdf=LI,
          title={"es": "Wind heeling moment evaluation using RANS CFD: implications for the IMO Weather Criterion across five vessel types",
                 "en": "Wind heeling moment evaluation using RANS CFD: implications for the IMO Weather Criterion across five vessel types"},
          ref="21st International Ship Stability Workshop (ISSW 2026) · Ferrol, Spain"))
@@ -139,11 +139,11 @@ PUBS.insert(0, dict(kind={"es": "Artículo en congreso", "en": "Conference paper
 EDU = [
     dict(title={"es": "Máster Habilitante Ingeniería Naval y Oceánica", "en": "Master's Degree in Naval and Oceanic Engineering"},
          org={"es": "Universidad Politécnica de Madrid", "en": "Universidad Politécnica de Madrid"},
-         date={"es": "09/2023 - 02/2026", "en": "09/2023 - 02/2026"}, link=LI + "details/education/",
+         date={"es": "09/2023 - 02/2026", "en": "09/2023 - 02/2026"}, link=LI,
          tech=["openfoam", "openfast", "python", "ansys", "maxsurf"]),
     dict(title={"es": "Arquitectura Naval", "en": "Bachelor's Degree in Naval Architect"},
          org={"es": "Universidad Politécnica de Madrid", "en": "Universidad Politécnica de Madrid"},
-         date={"es": "09/2019 - 06/2023", "en": "09/2019 - 06/2023"}, link=LI + "details/experience/",
+         date={"es": "09/2019 - 06/2023", "en": "09/2019 - 06/2023"}, link=LI,
          tech=["rhino", "maxsurf", "autocad", "foran", "matlab"]),
 ]
 
