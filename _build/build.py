@@ -75,6 +75,11 @@ EXP = [
 
 P = "./Imagenes/proyects/"
 PROJ = [
+    dict(kind="p", img=P + "TFM_openfoam.jpg", pdf="./pdf/TFM-369_Juan_Manuel_Munoz_Godin.pdf", repo="https://github.com/jmmungod6/TFM-369-JuanManuel-Munoz",
+         title={"es": "TFM. Plataforma semisumergible para aerogenerador offshore de 15 MW con acuicultura", "en": "Master's Thesis. Semi-submersible platform for a 15 MW offshore wind turbine with aquaculture"},
+         items={"es": ["Diseño conceptual, fondeo, estabilidad y escantillonado de la plataforma", "Más de 68 simulaciones acopladas aero-hidro-servo-elásticas en OpenFAST", "Caracterización de masa añadida y amortiguamiento con CFD en OpenFOAM"],
+                "en": ["Conceptual design, mooring, stability and structural scantlings of the platform", "68+ coupled aero-hydro-servo-elastic simulations in OpenFAST", "Added mass and damping characterization with CFD in OpenFOAM"]},
+         tech=["openfoam", "openfast", "ansys", "maxsurf", "python"]),
     dict(kind="p", img=P + "openfoam_2.png", link="https://drive.google.com/file/d/1wGSanUQRxbEQofowe4bJewNjH2lrZ9aG/view?usp=sharing",
          title={"es": "Simulación CFD.", "en": "CFD Simulation."},
          items={"es": ["Obtención de resistencia al avance del buque mediante simulación CFD.", "Obtención del coeficiente de estela y comparación con fórmulas empíricas"],
@@ -91,11 +96,6 @@ PROJ = [
          items={"es": ["Modelado y simulación de la plataforma flotante a través de Ansys-Aqwa", "Evaluación de los movimientos y tensiones de la plataforma", "Análisis del sistema de anclaje"],
                 "en": ["Modeling and simulation of the floating platform using ANSYS-AQWA.", "Evaluation of platform motions and stresses.", "Analysis of the mooring system."]},
          tech=["rhino", "maxsurf", "ansys"]),
-    dict(kind="p", img=P + "TFM_openfoam.jpg", pdf="./pdf/TFM-369_Juan_Manuel_Munoz_Godin.pdf", repo="https://github.com/jmmungod6/TFM-369-JuanManuel-Munoz",
-         title={"es": "TFM. Plataforma semisumergible para aerogenerador offshore de 15 MW con acuicultura", "en": "Master's Thesis. Semi-submersible platform for a 15 MW offshore wind turbine with aquaculture"},
-         items={"es": ["Diseño conceptual, fondeo, estabilidad y escantillonado de la plataforma", "Más de 68 simulaciones acopladas aero-hidro-servo-elásticas en OpenFAST", "Caracterización de masa añadida y amortiguamiento con CFD en OpenFOAM"],
-                "en": ["Conceptual design, mooring, stability and structural scantlings of the platform", "68+ coupled aero-hydro-servo-elastic simulations in OpenFAST", "Added mass and damping characterization with CFD in OpenFOAM"]},
-         tech=["openfoam", "openfast", "ansys", "maxsurf", "python"]),
     dict(kind="p", img=P + "FreeCAD.png", link=LI,
          title={"es": "TFG. Modelos de predicción de resistencia al avance en FreeCAD", "en": "Final Degree Project. Resistance prediction models in FreeCAD"},
          items={"es": ["Implementación de modelos semi-empíricos de predicción de resistencia al avance dentro del software libre FreeCAD", "Método de Holtrop y método de Amadeo"],
