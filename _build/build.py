@@ -25,7 +25,7 @@ UI = {
     "en": dict(nav=[("aboutme", "Professional Summary"), ("experience", "Experience"), ("projects", "Projects and publications"), ("education", "Education")],
                role="CFD Engineer | MSc Naval Architect and Marine Engineer", tech="Technologies", more="More info", all="All",
                personal="Projects", group="Group", pubs="Publications", tag_p="Personal", tag_g="Group",
-               cv="./pdf/Munoz Godin Juan Manuel - English CV.pdf", copy="Copy email", copied="Copied",
+               cv="./pdf/CV_JuanManuel_MunozGodin_EN.pdf", copy="Copy email", copied="Copied",
                top="Back to top"),
 }
 
