@@ -8,8 +8,8 @@ document.addEventListener('DOMContentLoaded', () => {
         root.lang = lang;
         langButtons.forEach(b => b.setAttribute('aria-pressed', b.dataset.setLang === lang));
         document.title = lang === 'es'
-            ? 'Juan Manuel Muñoz Godin · Arquitecto Naval'
-            : 'Juan Manuel Muñoz Godin · Naval Architect';
+            ? 'Juan Manuel Muñoz Godin · Ingeniero CFD'
+            : 'Juan Manuel Muñoz Godin · CFD Engineer';
         try { localStorage.setItem('lang', lang); } catch (e) {}
         if (scroll) window.scrollTo({ top: 0 });
         observeSections();

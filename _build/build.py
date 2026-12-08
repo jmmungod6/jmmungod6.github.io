@@ -258,18 +258,18 @@ page = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Juan Manuel Muñoz Godin · Arquitecto Naval</title>
-<meta name="description" content="Portfolio de Juan Manuel Muñoz Godin, Ingeniero Naval especializado en CFD e hidrodinámica.">
+<title>Juan Manuel Muñoz Godin · Ingeniero CFD</title>
+<meta name="description" content="Portfolio de Juan Manuel Muñoz Godin, Ingeniero CFD especializado en hidrodinámica naval.">
 <meta name="theme-color" content="#003153">
-<meta property="og:title" content="Juan Manuel Muñoz Godin · Naval Architect">
+<meta property="og:title" content="Juan Manuel Muñoz Godin · CFD Engineer">
 <meta property="og:image" content="./Imagenes/proyects/openfoam_2.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23003153'/%3E%3Cpath d='M5 19c4-5 7-5 11 0s7 5 11 0' fill='none' stroke='%23ffc900' stroke-width='2.5'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script src="https://kit.fontawesome.com/d3f74db245.js" crossorigin="anonymous" defer></script>
-<link rel="stylesheet" href="./css/estilos.css?v=4">
-<script src="./JS/script.js?v=4" defer></script>
+<link rel="stylesheet" href="./css/estilos.css?v=5">
+<script src="./JS/script.js?v=5" defer></script>
 </head>
 <body>
 <header class="topbar">
